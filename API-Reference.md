@@ -77,7 +77,7 @@ Estimate power at a given sample size.
 |---|---|---|
 | `sample_size` | required | Sample size to test |
 | `target_test` | `"all"` | Which effects to test. Options: `"all"`, `"overall"`, specific names (e.g., `"treatment"`), comma-separated list, post-hoc syntax (e.g., `"group[0] vs group[1]"`) |
-| `correction` | `None` | Multiple testing correction: `"bonferroni"`, `"holm"`, `"fdr"` / `"benjamini-hochberg"`, `"tukey"` (requires post-hoc contrasts in `target_test`) |
+| `correction` | `None` | Multiple testing correction: `"bonferroni"`, `"holm"`, `"fdr"` / `"benjamini-hochberg"`, `"tukey"` (requires post-hoc contrasts in `target_test`). See [API: Correction Methods](API-set-correction). |
 | `scenarios` | `False` | Enable scenario analysis (Optimistic/Realistic/Doomer) |
 | `print_results` | `True` | Print results table to stdout |
 | `return_results` | `False` | Return results as a Python dict |
@@ -219,7 +219,7 @@ Set the number of Monte Carlo simulations. Default: 1,600 for OLS, 800 for mixed
 | `n_simulations` | required | Number of simulations (positive integer) |
 | `model_type` | `None` | Which count to set: `None` (both), `"linear"` (OLS only), `"mixed"` (mixed models only) |
 
-See [Performance & Backends](Performance-and-Backends).
+See [Performance & Backends](Performance-and-Backends). **Detailed:** [API: set_simulations](API-set-simulations).
 
 ### set_alpha
 
@@ -245,13 +245,15 @@ model.set_seed(seed: int) -> MCPower
 
 Set random seed for reproducible results.
 
+**Detailed:** [API: set_alpha / set_power / set_seed](API-set-alpha-power-seed).
+
 ### set_parallel
 
 ```python
 model.set_parallel(enabled, n_cores: int = None) -> MCPower
 ```
 
-Control parallelization. `enabled` can be `True`, `False`, or `"mixedmodels"` (default).
+Control parallelization. `enabled` can be `True`, `False`, or `"mixedmodels"` (default). **Detailed:** [API: set_parallel](API-set-parallel).
 
 ### set_heterogeneity
 
@@ -269,13 +271,15 @@ model.set_heteroskedasticity(heteroskedasticity_correlation: float) -> MCPower
 
 Set heteroskedasticity (non-constant error variance). Introduces a correlation between the first predictor's values and the error standard deviation. Value range: -1 to 1.
 
+**Detailed:** [API: set_heterogeneity / set_heteroskedasticity](API-set-heterogeneity).
+
 ### set_max_failed_simulations
 
 ```python
 model.set_max_failed_simulations(percentage: float) -> MCPower
 ```
 
-Set the maximum proportion of allowed convergence failures for mixed models. Default: 0.03 (3%). Range: 0 to 1.
+Set the maximum proportion of allowed convergence failures for mixed models. Default: 0.03 (3%). Range: 0 to 1. **Detailed:** [API: set_max_failed_simulations](API-set-max-failed).
 
 ```python
 model.set_max_failed_simulations(0.10)  # Allow 10% failures
@@ -300,7 +304,7 @@ model.set_factor_levels("group=control,drug_a; dose=low,medium,high")  # multipl
 model.set_scenario_configs(configs: dict) -> MCPower
 ```
 
-Customize scenario analysis parameters. Provided configs are merged with defaults: existing scenario keys are updated, new keys are added. See [Scenario Analysis](Scenario-Analysis).
+Customize scenario analysis parameters. Provided configs are merged with defaults: existing scenario keys are updated, new keys are added. See [Scenario Analysis](Scenario-Analysis). **Detailed:** [API: set_scenario_configs](API-set-scenario-configs).
 
 ```python
 model.set_scenario_configs({
@@ -337,7 +341,7 @@ Upload empirical data. **Does not return `self`** -- cannot be chained. See [Upl
 model.apply() -> MCPower
 ```
 
-Apply all pending settings. Called automatically before `find_power()` or `find_sample_size()` if needed. Processes settings in the correct order: variable types, clusters, uploaded data, effects, correlations, heterogeneity, validation.
+Apply all pending settings. Called automatically before `find_power()` or `find_sample_size()` if needed. Processes settings in the correct order: variable types, clusters, uploaded data, effects, correlations, heterogeneity, validation. **Detailed:** [API: apply](API-apply).
 
 ---
 
@@ -358,6 +362,8 @@ model = (
 ---
 
 ## Progress Reporting
+
+**Detailed:** [API: Progress Reporting](API-Progress).
 
 The `progress_callback` parameter controls progress feedback:
 
@@ -382,6 +388,8 @@ model.find_power(100, progress_callback=False)                 # silent
 ---
 
 ## Return Value Structure
+
+**Detailed:** [API: Return Values](API-Return-Values).
 
 When `return_results=True`, both `find_power()` and `find_sample_size()` return a dictionary:
 

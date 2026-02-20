@@ -48,27 +48,9 @@ MCPower provides optional dependency groups for features that require additional
 
 | Group | Command | What It Adds |
 |---|---|---|
-| Core (no extras) | `pip install mcpower` | Standard power analysis (OLS, factors, scenarios) |
+| Core (no extras) | `pip install mcpower` | Standard power analysis (OLS, factors, scenarios, mixed models) |
 | `[pandas]` | `pip install mcpower[pandas]` | pandas DataFrame support for `upload_data()` |
-| `[lme]` | `pip install mcpower[lme]` | statsmodels fallback for mixed-effects models |
-| `[JIT]` | `pip install mcpower[JIT]` | Numba JIT compilation for Python solver |
-| `[all]` | `pip install mcpower[all]` | All of the above + testing tools |
-
-### Mixed-Effects Models
-
-```bash
-pip install mcpower[lme]
-```
-
-Installs **statsmodels** (>= 0.14.0), which provides a fallback backend for linear mixed-effects model fitting. MCPower includes its own custom LME solver by default, but statsmodels is available as an alternative backend. You do **not** need this for standard (non-clustered) analyses.
-
-### JIT Compilation
-
-```bash
-pip install mcpower[JIT]
-```
-
-Installs **Numba** (>= 0.61.0), which provides just-in-time compilation for the Python solver. This serves as a middle-tier performance option between the pure Python backend and the C++ native backend.
+| `[all]` | `pip install mcpower[all]` | pandas + statsmodels + scipy |
 
 ### All Optional Dependencies
 
@@ -76,7 +58,7 @@ Installs **Numba** (>= 0.61.0), which provides just-in-time compilation for the 
 pip install mcpower[all]
 ```
 
-Installs everything: Numba, statsmodels, and testing tools (pytest, pytest-cov).
+Installs pandas, statsmodels (legacy fallback for mixed models), and scipy.
 
 ---
 
@@ -97,26 +79,22 @@ Installs everything: Numba, statsmodels, and testing tools (pytest, pytest-cov).
 | Package | Install With | Purpose |
 |---|---|---|
 | pandas | `mcpower[pandas]` | DataFrame input for `upload_data()` |
-| statsmodels | `mcpower[lme]` | Fallback backend for mixed-effects models |
-| Numba | `mcpower[JIT]` | JIT compilation for Python solver |
 
 ---
 
 ## C++ Backend
 
-MCPower includes a native C++ backend built with pybind11 and Eigen for high-performance computation. During installation, `pip install mcpower` automatically attempts to compile this backend using scikit-build-core and CMake.
+MCPower includes a native C++ backend built with pybind11 and Eigen for high-performance computation. During installation, `pip install mcpower` automatically compiles this backend using scikit-build-core and CMake.
 
-**If compilation succeeds:** MCPower uses the C++ backend automatically with significant speedups (roughly 200x faster for mixed-effects random intercept models).
+The C++ backend is **required** — it provides ~200x speedups for mixed-effects models and handles all distribution functions via Boost.Math. If compilation fails (e.g., no C++ compiler available), MCPower will not work.
 
-**If compilation fails** (e.g., no C++ compiler available): MCPower falls back gracefully to the pure Python backend. All features remain available -- only performance differs.
-
-You can check which backend is active:
+You can verify the backend is active:
 
 ```python
 from mcpower.backends import get_backend_info
 
 info = get_backend_info()
-print(info["name"])  # e.g., "NativeBackend" or "PythonBackend"
+print(info["name"])  # "NativeBackend"
 ```
 
 For more details, see [Performance & Backends](Performance-and-Backends).

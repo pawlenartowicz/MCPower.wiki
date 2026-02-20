@@ -39,7 +39,7 @@ data = pd.read_csv("my_data.csv")
 
 model = MCPower("mpg = hp + wt + cyl")
 model.upload_data(data[["hp", "wt", "cyl"]])
-model.set_effects("hp=0.5, wt=0.3, cyl[2]=0.2, cyl[3]=0.4")
+model.set_effects("hp=0.5, wt=0.3, cyl[6]=0.2, cyl[8]=0.4")
 model.find_power(sample_size=100)
 ```
 

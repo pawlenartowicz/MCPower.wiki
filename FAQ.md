@@ -84,10 +84,12 @@ model.find_power(sample_size=150)
 
 **Q: C++ backend not available**
 
-A: The C++ extension failed to compile during installation. This is usually due to missing C++ compiler. MCPower works fine without it -- install Numba for a faster fallback:
-```bash
-pip install mcpower[JIT]
-```
+A: The C++ extension failed to compile during installation. This is usually due to a missing C++ compiler. The C++ backend is required for MCPower to function. Make sure you have a C++ compiler installed:
+- **Linux:** `sudo apt install build-essential cmake` (Ubuntu/Debian) or `sudo dnf install gcc-c++ cmake` (Fedora)
+- **macOS:** `xcode-select --install`
+- **Windows:** Install [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
+
+Then reinstall: `pip install --force-reinstall mcpower`
 
 ---
 
@@ -96,11 +98,9 @@ pip install mcpower[JIT]
 **Q: How can I speed up the analysis?**
 
 A: Several options:
-1. Use the C++ backend (compiled automatically during install)
-2. Install Numba: `pip install mcpower[JIT]`
-3. Enable parallelization: `model.set_parallel(True)`
-4. Reduce simulations for exploratory work: `model.set_simulations(500)`
-5. Disable progress output: `progress_callback=False`
+1. The C++ backend is compiled automatically during install — verify with `get_backend_info()`
+2. Enable parallelization: `model.set_parallel(True)`
+3. Reduce simulations for exploratory work: `model.set_simulations(500)`
 
 See [Performance & Backends](Performance-and-Backends) for details.
 
