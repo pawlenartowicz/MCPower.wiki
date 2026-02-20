@@ -212,7 +212,7 @@ model.set_cluster("classroom", ICC=0.10, n_per_parent=3)
 model.set_simulations(n_simulations: int, model_type: str = None) -> MCPower
 ```
 
-Set the number of Monte Carlo simulations. Default: 1,600 for OLS, 400 for mixed models. Higher values increase precision but take longer.
+Set the number of Monte Carlo simulations. Default: 1,600 for OLS, 800 for mixed models. Higher values increase precision but take longer.
 
 | Parameter | Default | Description |
 |---|---|---|
@@ -272,7 +272,7 @@ Set heteroskedasticity (non-constant error variance). Introduces a correlation b
 ### set_max_failed_simulations
 
 ```python
-model.set_max_failed_simulations(threshold: float) -> MCPower
+model.set_max_failed_simulations(percentage: float) -> MCPower
 ```
 
 Set the maximum proportion of allowed convergence failures for mixed models. Default: 0.03 (3%). Range: 0 to 1.

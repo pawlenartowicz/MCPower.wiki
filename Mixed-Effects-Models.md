@@ -35,7 +35,7 @@ The ICC is defined as $\tau^2 / (\tau^2 + \sigma^2_{\text{within}})$, where $\si
 
 Since MCPower standardizes all continuous predictors to Var = 1, the correction simplifies to $\sum \beta_j^2$ for continuous-only models. For binary predictors the variance is $p(1-p)$, and for factor dummies $p_k(1-p_k)$.
 
-> **Example:** With `treatment=0.5` (binary, p=0.5) and `motivation=0.3` (continuous), the within-cluster variance is $1 + 0.5^2 \times 0.25 + 0.3^2 \times 1.0 = 1.153$, and $\tau^2$ is scaled by this factor.
+> **Example:** With `treatment=0.5` (binary, p=0.5) and `motivation=0.3` (continuous), the within-cluster variance is $1 + 0.5^2 \times 0.25 + 0.3^2 \times 1.0 = 1.1525$, and $\tau^2$ is scaled by this factor.
 
 ### Parameters
 
@@ -142,9 +142,7 @@ The `n_per_parent` parameter specifies how many sub-groups exist within each par
 
 1. **Increase number of clusters** (more important than cluster size)
    - 20-30 clusters minimum, 50+ ideal
-2. **Minimum 25 observations per cluster** (enforced by validator)
-3. **Minimum 10 observations per parameter** (enforced by complexity validator)
-   - Parameters = 1 (intercept) + n_fixed_effects + 2 (variance components)
+2. **Minimum 5 observations per cluster** (enforced by validator, warning below 10)
 4. **Lower ICC is better for power**
    - ICC < 0.2: manageable
    - ICC > 0.4: challenging, need larger samples
@@ -164,14 +162,13 @@ model.set_max_failed_simulations(0.30)  # 30% for complex models
 ## Constraints
 
 - **Random intercepts** `(1|group)` — fully supported with C++ acceleration
-- **Random slopes** `(1 + x|group)` — supported (Python solver only, no C++ acceleration)
-- **Nested effects** `(1|A/B)` — supported (Python solver only)
+- **Random slopes** `(1 + x|group)` — supported with C++ acceleration
+- **Nested effects** `(1|A/B)` — supported with C++ acceleration
 - **Cross-classified** `(1|A) + (1|B)` where A and B are independent — supported as independent clusters
 - **Random slopes without intercept** `(0 + x|group)` — not supported
 - **Crossed random effects** — not supported (only nested)
 - ICC must be between 0.1 and 0.9 (or exactly 0)
-- Minimum 25 observations per cluster
-- Minimum 10 observations per parameter
+- Minimum 5 observations per cluster (warning below 10)
 
 ## Complete Examples
 

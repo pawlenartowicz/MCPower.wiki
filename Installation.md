@@ -49,6 +49,7 @@ MCPower provides optional dependency groups for features that require additional
 | Group | Command | What It Adds |
 |---|---|---|
 | Core (no extras) | `pip install mcpower` | Standard power analysis (OLS, factors, scenarios) |
+| `[pandas]` | `pip install mcpower[pandas]` | pandas DataFrame support for `upload_data()` |
 | `[lme]` | `pip install mcpower[lme]` | statsmodels fallback for mixed-effects models |
 | `[JIT]` | `pip install mcpower[JIT]` | Numba JIT compilation for Python solver |
 | `[all]` | `pip install mcpower[all]` | All of the above + testing tools |
@@ -88,10 +89,16 @@ Installs everything: Numba, statsmodels, and testing tools (pytest, pytest-cov).
 | Package | Purpose |
 |---|---|
 | NumPy | Array operations, random number generation |
-| Pandas | Data handling, uploaded data processing |
-| SciPy | Statistical distributions, optimization |
 | matplotlib | Power curve plots and visualizations |
 | joblib | Parallel execution for mixed-effects models |
+
+**Optional dependencies:**
+
+| Package | Install With | Purpose |
+|---|---|---|
+| pandas | `mcpower[pandas]` | DataFrame input for `upload_data()` |
+| statsmodels | `mcpower[lme]` | Fallback backend for mixed-effects models |
+| Numba | `mcpower[JIT]` | JIT compilation for Python solver |
 
 ---
 

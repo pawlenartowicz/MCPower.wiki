@@ -43,7 +43,14 @@ model.set_effects("hp=0.5, wt=0.3, cyl[2]=0.2, cyl[3]=0.4")
 model.find_power(sample_size=100)
 ```
 
-Pass a pandas DataFrame containing the predictor columns. The outcome variable is always simulated, not uploaded.
+You can also pass a dict of lists (no pandas required):
+
+```python
+data = {"hp": [110, 93, ...], "wt": [2.62, 2.32, ...], "cyl": [6, 4, ...]}
+model.upload_data(data)
+```
+
+Pass a pandas DataFrame or a dict of lists containing the predictor columns. The outcome variable is always simulated, not uploaded.
 
 ---
 
@@ -180,3 +187,17 @@ model.find_sample_size(
 5. **Strict mode preserves all relationships** -- including non-linear ones and interactions between uploaded variables -- by bootstrapping whole rows rather than generating from distributions.
 
 6. **You can mix uploaded and created variables.** Variables in the formula that are not in the uploaded data are generated synthetically.
+
+---
+
+## CSV File Format Requirements
+
+When loading CSV files with Python's built-in `csv` module:
+
+- **Use comma separators** (not semicolons or tabs)
+- **Include a header row** with column names
+- **Consistent data types per column** -- don't mix numbers and text in one column
+- **Avoid special characters in column names** -- stick to letters, numbers, and underscores
+- **No missing values or empty cells** -- fill or remove incomplete rows before uploading
+- **UTF-8 encoding** -- save your CSV with UTF-8 encoding
+- **No trailing commas** -- ensure rows don't end with extra commas

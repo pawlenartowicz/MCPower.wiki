@@ -37,7 +37,7 @@ A: `find_power(sample_size=N)` tells you the power at a given N. `find_sample_si
 
 **Q: How many clusters do I need?**
 
-A: Minimum 20-30 clusters; 50+ is ideal. More clusters (not larger clusters) is the most effective way to increase power. Each cluster must have at least 25 observations.
+A: Minimum 20-30 clusters; 50+ is ideal. More clusters (not larger clusters) is the most effective way to increase power. Each cluster must have at least 5 observations (warning below 10).
 
 **Q: What ICC should I use?**
 
@@ -76,18 +76,10 @@ Also consider increasing sample size per cluster.
 
 **Q: "Insufficient observations per cluster"**
 
-A: Cluster size < 25 (the enforced minimum). Increase `sample_size` or decrease `n_clusters`:
+A: Cluster size < 5 (the enforced minimum). Increase `sample_size` or decrease `n_clusters`:
 ```python
-# 750/30 = 25 per cluster
-model.find_power(sample_size=750)
-```
-
-**Q: "Insufficient observations per parameter"**
-
-A: Need at least 10 observations per parameter for stable estimation. Parameters = 1 (intercept) + n_fixed_effects + 2 (variance components). With 3 fixed effects: 6 parameters, need 60 obs/cluster.
-```python
-# 1800/30 = 60 per cluster
-model.find_power(sample_size=1800)
+# 150/30 = 5 per cluster
+model.find_power(sample_size=150)
 ```
 
 **Q: C++ backend not available**
