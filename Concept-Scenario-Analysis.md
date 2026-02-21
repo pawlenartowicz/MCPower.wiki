@@ -102,4 +102,4 @@ model.set_scenario_configs({
 
 - **[Tutorial: Your First Power Analysis](Tutorial-First-Analysis)** -- scenario analysis in a complete workflow
 - **[API Reference: set_scenario_configs](API-Reference#set_scenario_configs)** -- full parameter documentation
-- **[Scenario Analysis](Scenario-Analysis)** -- detailed reference with output examples
+- **[Scenario Analysis](Concept-Scenario-Analysis)** -- detailed reference with output examples

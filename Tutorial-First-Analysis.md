@@ -229,7 +229,7 @@ Setting a seed ensures you get the same results each time you run the analysis.
 - **[Tutorial: Finding the Right Sample Size](Tutorial-Sample-Size)** -- Search for the minimum N that achieves your target power
 - **[Tutorial: Testing Interactions](Tutorial-Interactions)** -- Check if the effect of one variable depends on another
 - **[Tutorial: Correlated Predictors](Tutorial-Correlations)** -- Account for correlations between predictors
-- **[Effect Sizes](Effect-Sizes)** -- Guidelines for choosing appropriate effect sizes
-- **[Variable Types](Variable-Types)** -- Binary, factor, and distribution options
-- **[Scenario Analysis](Scenario-Analysis)** -- Understanding the three scenarios in depth
+- **[Effect Sizes](Concept-Effect-Sizes)** -- Guidelines for choosing appropriate effect sizes
+- **[Variable Types](Concept-Variable-Types)** -- Binary, factor, and distribution options
+- **[Scenario Analysis](Concept-Scenario-Analysis)** -- Understanding the three scenarios in depth
 - **[API Reference](API-Reference)** -- Full parameter documentation for `find_power` and all configuration methods

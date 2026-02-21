@@ -126,6 +126,6 @@ $$N_{\text{mixed}} \approx N_{\text{OLS}} \times [1 + (m - 1) \times \text{ICC}]
 
 ## Learn More
 
-- **[Mixed-Effects Models](Mixed-Effects-Models)** -- full reference with statistical details and examples
+- **[Mixed-Effects Models](Concept-Mixed-Effects)** -- full reference with statistical details and examples
 - **[API Reference: set_cluster](API-Reference#set_cluster)** -- complete parameter documentation
 - **[Concept: Performance](Concept-Performance)** -- C++ solver performance for mixed models

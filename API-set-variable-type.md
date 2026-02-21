@@ -100,7 +100,7 @@ model.find_power(sample_size=150)
 
 ## See Also
 
-- [Variable Types](Variable-Types) -- Full guide to variable types and distributions
+- [Variable Types](Concept-Variable-Types) -- Full guide to variable types and distributions
 - [API: set_effects()](API-set-effects) -- Setting effect sizes for typed variables
 - [API: set_factor_levels()](API-set-factor-levels) -- Define named factor levels
 - [API: upload_data()](API-upload-data) -- Automatic type detection from empirical data

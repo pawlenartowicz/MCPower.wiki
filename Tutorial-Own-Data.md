@@ -273,8 +273,8 @@ The default (`True`) is recommended — it produces clearer, more readable outpu
 ## Next Steps
 
 - **[Tutorial: CSV Preparation](Tutorial-CSV-Preparation)** -- formatting your CSV file correctly
-- **[Uploading Data](Uploading-Data)** -- full concept reference for `upload_data()`
-- **[Effect Sizes](Effect-Sizes)** -- choosing appropriate effect sizes
-- **[Variable Types](Variable-Types)** -- all available variable types
-- **[Correlations](Correlations)** -- setting predictor correlations
+- **[Uploading Data](Tutorial-Own-Data)** -- full concept reference for `upload_data()`
+- **[Effect Sizes](Concept-Effect-Sizes)** -- choosing appropriate effect sizes
+- **[Variable Types](Concept-Variable-Types)** -- all available variable types
+- **[Correlations](Concept-Correlations)** -- setting predictor correlations
 - **[API Reference](API-Reference)** -- full `upload_data()` parameter documentation

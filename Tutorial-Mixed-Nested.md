@@ -389,6 +389,6 @@ The nested model will typically show lower power for the same total N because th
 
 - **[Tutorial: Random Intercepts](Tutorial-Mixed-Intercepts)** -- The simpler single-level random intercept model
 - **[Tutorial: Random Slopes](Tutorial-Mixed-Slopes)** -- When the treatment effect varies across clusters
-- **[Mixed-Effects Models](Mixed-Effects-Models)** -- Overview of all mixed-effects features
-- **[Effect Sizes](Effect-Sizes)** -- Guidelines for choosing standardized effect sizes
+- **[Mixed-Effects Models](Concept-Mixed-Effects)** -- Overview of all mixed-effects features
+- **[Effect Sizes](Concept-Effect-Sizes)** -- Guidelines for choosing standardized effect sizes
 - **[API Reference](API-Reference)** -- Full parameter documentation for `set_cluster()` and `find_power()`

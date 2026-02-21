@@ -40,7 +40,7 @@ List predictors separated by `+`:
 model = MCPower("satisfaction = treatment + motivation + age")
 ```
 
-Each predictor becomes a term in the regression model. By default, all variables are treated as continuous (standard normal). Use `set_variable_type()` to change types. See [Variable Types](Variable-Types).
+Each predictor becomes a term in the regression model. By default, all variables are treated as continuous (standard normal). Use `set_variable_type()` to change types. See [Variable Types](Concept-Variable-Types).
 
 ---
 
@@ -106,7 +106,7 @@ model = MCPower("y ~ x1 + (1 + x1|school)")
 model = MCPower("y ~ treatment + (1|school/classroom)")
 ```
 
-Random effects require additional configuration via `set_cluster()`. See [Mixed-Effects Models](Mixed-Effects-Models) for full documentation.
+Random effects require additional configuration via `set_cluster()`. See [Mixed-Effects Models](Concept-Mixed-Effects) for full documentation.
 
 ---
 

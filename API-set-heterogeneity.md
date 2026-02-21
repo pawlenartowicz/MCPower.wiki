@@ -134,6 +134,6 @@ If you want to explore a range of violations, use scenario analysis. If you want
 
 ## See Also
 
-- [Scenario Analysis](Scenario-Analysis) -- Automatic robustness testing
+- [Scenario Analysis](Concept-Scenario-Analysis) -- Automatic robustness testing
 - [API: set_scenario_configs](API-set-scenario-configs) -- Customizing scenario parameters
 - [API Reference](API-Reference) -- Full method listing

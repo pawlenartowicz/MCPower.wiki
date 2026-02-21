@@ -104,7 +104,7 @@ model.find_power(sample_size=600)  # 600 / 20 = 30 obs per cluster
 
 ## See Also
 
-- [Mixed-Effects Models](Mixed-Effects-Models) -- Full conceptual guide to clustering, ICC, and design effects
+- [Mixed-Effects Models](Concept-Mixed-Effects) -- Full conceptual guide to clustering, ICC, and design effects
 - [Tutorial: Mixed-Effects Models](Tutorial-Mixed-Intercepts) -- Step-by-step mixed model analysis
 - [API: Constructor](API-Constructor) -- Random-effect formula syntax
 - [API: find_power()](API-find-power) -- Running the analysis after configuring clusters

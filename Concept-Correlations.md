@@ -95,6 +95,6 @@ Fix by reducing extreme correlations or checking logical consistency.
 
 ## Learn More
 
-- **[Correlations](Correlations)** -- full reference with string format, matrix format, and examples
-- **[Uploading Data](Uploading-Data)** -- correlation preservation from empirical data
+- **[Correlations](Concept-Correlations)** -- full reference with string format, matrix format, and examples
+- **[Uploading Data](Tutorial-Own-Data)** -- correlation preservation from empirical data
 - **[API Reference: set_correlations](API-Reference#set_correlations)** -- full parameter documentation

@@ -109,6 +109,6 @@ result = model.find_power(
 
 - [API: find_sample_size()](API-find-sample-size) -- Find the minimum sample size for target power
 - [Tutorial: Your First Power Analysis](Tutorial-First-Analysis) -- Step-by-step walkthrough
-- [Multiple Testing Corrections](Multiple-Testing-Corrections) -- When and how to apply corrections
-- [ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests) -- Post-hoc pairwise comparisons
-- [Scenario Analysis](Scenario-Analysis) -- Robustness testing under assumption violations
+- [Multiple Testing Corrections](Tutorial-Multiple-Testing) -- When and how to apply corrections
+- [ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc) -- Post-hoc pairwise comparisons
+- [Scenario Analysis](Concept-Scenario-Analysis) -- Robustness testing under assumption violations

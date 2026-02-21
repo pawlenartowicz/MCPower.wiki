@@ -122,7 +122,7 @@ model.find_power(sample_size=100)
 
 ## See Also
 
-- [Uploading Data](Uploading-Data) -- Full conceptual guide to data upload and correlation preservation
+- [Uploading Data](Tutorial-Own-Data) -- Full conceptual guide to data upload and correlation preservation
 - [Tutorial: Using Your Own Data](Tutorial-Own-Data) -- Step-by-step walkthrough with real data
 - [API: set_variable_type()](API-set-variable-type) -- Manual type specification (alternative to auto-detection)
 - [API: set_factor_levels()](API-set-factor-levels) -- Define named levels without data

@@ -297,6 +297,6 @@ print(f"Minimum sample size: {min_n}")
 - **[Tutorial: Your First Power Analysis](Tutorial-First-Analysis)** -- Check power at a specific sample size
 - **[Tutorial: Testing Interactions](Tutorial-Interactions)** -- Interactions typically require larger samples
 - **[Tutorial: Correlated Predictors](Tutorial-Correlations)** -- Predictor correlations affect sample size requirements
-- **[Effect Sizes](Effect-Sizes)** -- Guidelines for choosing appropriate effect sizes
-- **[Scenario Analysis](Scenario-Analysis)** -- Understanding the three scenarios in depth
+- **[Effect Sizes](Concept-Effect-Sizes)** -- Guidelines for choosing appropriate effect sizes
+- **[Scenario Analysis](Concept-Scenario-Analysis)** -- Understanding the three scenarios in depth
 - **[API Reference](API-Reference)** -- Full parameter documentation for `find_sample_size`

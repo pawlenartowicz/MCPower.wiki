@@ -105,6 +105,6 @@ Default core count: `cpu_count // 2`. Override with `set_parallel(True, n_cores=
 
 ## Learn More
 
-- **[Performance & Backends](Performance-and-Backends)** -- full backend reference with solver details
+- **[Performance & Backends](Concept-Performance)** -- full backend reference with solver details
 - **[API Reference: set_simulations](API-Reference#set_simulations)** -- simulation count configuration
 - **[API Reference: set_parallel](API-Reference#set_parallel)** -- parallelization configuration

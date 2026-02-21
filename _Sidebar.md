@@ -4,6 +4,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
+- [FAQ](FAQ)
 
 **Tutorials**
 - [Your First Power Analysis](Tutorial-First-Analysis)
@@ -28,16 +29,6 @@
 
 **Reference**
 - [Model Specification](Model-Specification)
-- [Variable Types](Variable-Types)
-- [Effect Sizes](Effect-Sizes)
-- [Correlations](Correlations)
-- [Scenario Analysis](Scenario-Analysis)
-- [ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests)
-- [Multiple Testing Corrections](Multiple-Testing-Corrections)
-- [Uploading Data](Uploading-Data)
-- [Mixed-Effects Models](Mixed-Effects-Models)
-- [Performance & Backends](Performance-and-Backends)
-- [FAQ](FAQ)
 
 **API Reference**
 - [API Index](API-Reference)

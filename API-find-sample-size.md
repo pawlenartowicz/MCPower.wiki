@@ -87,5 +87,5 @@ result = model.find_sample_size(
 
 - [API: find_power()](API-find-power) -- Estimate power at a fixed sample size
 - [Tutorial: Finding Sample Size](Tutorial-Sample-Size) -- Step-by-step sample size determination
-- [Multiple Testing Corrections](Multiple-Testing-Corrections) -- Correction methods explained
-- [Scenario Analysis](Scenario-Analysis) -- Robustness testing under assumption violations
+- [Multiple Testing Corrections](Tutorial-Multiple-Testing) -- Correction methods explained
+- [Scenario Analysis](Concept-Scenario-Analysis) -- Robustness testing under assumption violations

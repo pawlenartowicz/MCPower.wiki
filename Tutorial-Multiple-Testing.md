@@ -275,8 +275,8 @@ MCPower precomputes correction-adjusted critical values **before** running simul
 
 ## Next Steps
 
-- **[Multiple Testing Corrections](Multiple-Testing-Corrections)** -- full concept reference
+- **[Multiple Testing Corrections](Tutorial-Multiple-Testing)** -- full concept reference
 - **[Tutorial: ANOVA & Post-Hoc Comparisons](Tutorial-ANOVA-PostHoc)** -- using Tukey correction with factor variables
-- **[ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests)** -- post-hoc comparison syntax and Tukey details
-- **[Scenario Analysis](Scenario-Analysis)** -- combining corrections with robustness testing
+- **[ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc)** -- post-hoc comparison syntax and Tukey details
+- **[Scenario Analysis](Concept-Scenario-Analysis)** -- combining corrections with robustness testing
 - **[API Reference](API-Reference)** -- full `find_power()` and `find_sample_size()` parameter documentation

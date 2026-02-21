@@ -17,15 +17,15 @@ A: MCPower currently supports:
 
 **Q: How many simulations should I use?**
 
-A: The default (1,600 for OLS) is sufficient for most cases. For mixed models, the default is lower because each simulation is more expensive, consider changing for final calculation. See [Performance & Backends](Performance-and-Backends).
+A: The default (1,600 for OLS) is sufficient for most cases. For mixed models, the default is lower because each simulation is more expensive, consider changing for final calculation. See [Performance & Backends](Concept-Performance).
 
 **Q: Can I use my own data?**
 
-A: Yes, use `upload_data()` to preserve real-world distributions and correlations. MCPower auto-detects variable types and offers three correlation preservation modes. See [Uploading Data](Uploading-Data).
+A: Yes, use `upload_data()` to preserve real-world distributions and correlations. MCPower auto-detects variable types and offers three correlation preservation modes. See [Uploading Data](Tutorial-Own-Data).
 
 **Q: What effect size should I use?**
 
-A: Effect sizes are standardized coefficients. Guidelines: small (0.1 continuous / 0.2 binary), medium (0.25 / 0.5), large (0.4 / 0.8). Base them on prior research or the smallest practically meaningful effect. See [Effect Sizes](Effect-Sizes).
+A: Effect sizes are standardized coefficients. Guidelines: small (0.1 continuous / 0.2 binary), medium (0.25 / 0.5), large (0.4 / 0.8). Base them on prior research or the smallest practically meaningful effect. See [Effect Sizes](Concept-Effect-Sizes).
 
 **Q: What's the difference between find_power and find_sample_size?**
 
@@ -102,7 +102,7 @@ A: Several options:
 2. Enable parallelization: `model.set_parallel(True)`
 3. Reduce simulations for exploratory work: `model.set_simulations(500)`
 
-See [Performance & Backends](Performance-and-Backends) for details.
+See [Performance & Backends](Concept-Performance) for details.
 
 **Q: Should I enable parallelization?**
 

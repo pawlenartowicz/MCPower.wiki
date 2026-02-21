@@ -77,5 +77,5 @@ model.find_power(sample_size=120)
 - [API: set_variable_type()](API-set-variable-type) -- Declare factor variables
 - [API: set_effects()](API-set-effects) -- Set effects using named level bracket notation
 - [API: upload_data()](API-upload-data) -- Automatic named levels from empirical data
-- [ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests) -- Factor comparisons and post-hoc tests
-- [Variable Types](Variable-Types) -- Factor variable concepts
+- [ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc) -- Factor comparisons and post-hoc tests
+- [Variable Types](Concept-Variable-Types) -- Factor variable concepts

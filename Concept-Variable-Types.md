@@ -92,7 +92,7 @@ Override auto-detection with the `data_types` parameter in `upload_data()`.
 
 ## Learn More
 
-- **[Uploading Data](Uploading-Data)** -- auto-detection, correlation preservation, named levels
-- **[ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests)** -- factor variables in ANOVA designs
+- **[Uploading Data](Tutorial-Own-Data)** -- auto-detection, correlation preservation, named levels
+- **[ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc)** -- factor variables in ANOVA designs
 - **[API Reference: set_variable_type](API-Reference#set_variable_type)** -- full parameter documentation
 - **[API Reference: set_factor_levels](API-Reference#set_factor_levels)** -- named levels without data

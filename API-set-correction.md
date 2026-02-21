@@ -148,7 +148,7 @@ MCPower precomputes correction-adjusted critical t-values **before** running sim
 
 ## See Also
 
-- [Multiple Testing Corrections](Multiple-Testing-Corrections) -- Detailed guide with output examples
-- [ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests) -- Post-hoc pairwise comparisons
+- [Multiple Testing Corrections](Tutorial-Multiple-Testing) -- Detailed guide with output examples
+- [ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc) -- Post-hoc pairwise comparisons
 - [API Reference](API-Reference) -- Full method listing
 - [API: Return Values](API-Return-Values) -- Accessing corrected power programmatically

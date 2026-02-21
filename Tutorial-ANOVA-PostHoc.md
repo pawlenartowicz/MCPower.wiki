@@ -281,9 +281,9 @@ model.find_power(
 
 ## Next Steps
 
-- **[ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests)** -- full concept reference for post-hoc comparisons
+- **[ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc)** -- full concept reference for post-hoc comparisons
 - **[Tutorial: Multiple Testing Corrections](Tutorial-Multiple-Testing)** -- controlling false positives across many tests
-- **[Multiple Testing Corrections](Multiple-Testing-Corrections)** -- when to use Tukey vs Bonferroni vs FDR
-- **[Effect Sizes](Effect-Sizes)** -- choosing appropriate effect sizes for factor levels
-- **[Variable Types](Variable-Types)** -- factor variable configuration details
+- **[Multiple Testing Corrections](Tutorial-Multiple-Testing)** -- when to use Tukey vs Bonferroni vs FDR
+- **[Effect Sizes](Concept-Effect-Sizes)** -- choosing appropriate effect sizes for factor levels
+- **[Variable Types](Concept-Variable-Types)** -- factor variable configuration details
 - **[API Reference](API-Reference)** -- full `find_power()` and `set_factor_levels()` parameter documentation

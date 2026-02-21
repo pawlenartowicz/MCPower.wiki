@@ -284,7 +284,7 @@ model.set_effects("income=0.30, education=0.25, social_support=0.40")
 model.find_sample_size(target_test="all", from_size=50, to_size=400, by=10)
 ```
 
-See [Uploading Data](Uploading-Data) for details on correlation preservation modes.
+See [Uploading Data](Tutorial-Own-Data) for details on correlation preservation modes.
 
 ### Check if correlations are causing problems
 
@@ -297,7 +297,7 @@ If power is unexpectedly low, check whether high correlations are the cause by r
 - **[Tutorial: Your First Power Analysis](Tutorial-First-Analysis)** -- The basics of `find_power`
 - **[Tutorial: Finding the Right Sample Size](Tutorial-Sample-Size)** -- Systematic sample size search
 - **[Tutorial: Testing Interactions](Tutorial-Interactions)** -- Interactions between correlated predictors
-- **[Correlations](Correlations)** -- Full reference on correlation specification, matrix format, and limitations
-- **[Uploading Data](Uploading-Data)** -- Using empirical data with preserved correlations
-- **[Scenario Analysis](Scenario-Analysis)** -- Correlation noise and robustness testing
+- **[Correlations](Concept-Correlations)** -- Full reference on correlation specification, matrix format, and limitations
+- **[Uploading Data](Tutorial-Own-Data)** -- Using empirical data with preserved correlations
+- **[Scenario Analysis](Concept-Scenario-Analysis)** -- Correlation noise and robustness testing
 - **[API Reference](API-Reference)** -- Full parameter documentation for `set_correlations`

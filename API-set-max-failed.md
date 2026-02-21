@@ -96,6 +96,6 @@ For standard OLS (linear regression) models, convergence failures do not occur. 
 
 ## See Also
 
-- [Mixed-Effects Models](Mixed-Effects-Models) -- Complete guide to mixed-effects support
+- [Mixed-Effects Models](Concept-Mixed-Effects) -- Complete guide to mixed-effects support
 - [API Reference](API-Reference) -- Full method listing
 - [API: set_simulations](API-set-simulations) -- Controlling simulation counts

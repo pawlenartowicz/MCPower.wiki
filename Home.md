@@ -64,9 +64,9 @@ If you use MCPower in your research, please cite it:
 - [Installation](Installation) -- Get MCPower installed (Python library or desktop app)
 - [Quick Start](Quick-Start) -- Your first power analysis in 2 minutes
 - [Model Specification](Model-Specification) -- Formula syntax and model building
-- [Effect Sizes](Effect-Sizes) -- Setting and interpreting effect sizes
-- [Mixed-Effects Models](Mixed-Effects-Models) -- Random intercepts, slopes, and nested effects
-- [ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests) -- Pairwise comparisons between factor levels
+- [Effect Sizes](Concept-Effect-Sizes) -- Setting and interpreting effect sizes
+- [Mixed-Effects Models](Concept-Mixed-Effects) -- Random intercepts, slopes, and nested effects
+- [ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc) -- Pairwise comparisons between factor levels
 - [API Reference](API-Reference) -- Full method reference
 
 ## Links

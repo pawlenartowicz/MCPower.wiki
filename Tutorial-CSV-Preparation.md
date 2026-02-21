@@ -245,5 +245,5 @@ Before uploading your CSV, verify:
 ## Next Steps
 
 - **[Tutorial: Power Analysis with Your Own Data](Tutorial-Own-Data)** -- using your uploaded data in a full analysis
-- **[Uploading Data](Uploading-Data)** -- full concept reference for `upload_data()`
+- **[Uploading Data](Tutorial-Own-Data)** -- full concept reference for `upload_data()`
 - **[API Reference](API-Reference)** -- complete `upload_data()` parameter documentation

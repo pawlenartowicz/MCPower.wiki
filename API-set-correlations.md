@@ -80,6 +80,6 @@ model.find_power(sample_size=100)
 
 ## See Also
 
-- [Correlations](Correlations) -- Full guide to predictor correlations
+- [Correlations](Concept-Correlations) -- Full guide to predictor correlations
 - [API: upload_data()](API-upload-data) -- Automatic correlation preservation from empirical data
 - [Tutorial: Your First Power Analysis](Tutorial-First-Analysis) -- Adding correlations to a model

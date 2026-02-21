@@ -97,7 +97,7 @@ info = get_backend_info()
 print(info["name"])  # "NativeBackend"
 ```
 
-For more details, see [Performance & Backends](Performance-and-Backends).
+For more details, see [Performance & Backends](Concept-Performance).
 
 ---
 

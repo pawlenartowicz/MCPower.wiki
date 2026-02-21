@@ -85,4 +85,4 @@ model = MCPower("satisfaction ~ treatment + motivation + (1|school)")
 - [Model Specification](Model-Specification) -- Full formula syntax reference
 - [Tutorial: Your First Power Analysis](Tutorial-First-Analysis) -- Step-by-step walkthrough
 - [Quick Start](Quick-Start) -- Get running in 2 minutes
-- [Mixed-Effects Models](Mixed-Effects-Models) -- Random-effect formula syntax
+- [Mixed-Effects Models](Concept-Mixed-Effects) -- Random-effect formula syntax

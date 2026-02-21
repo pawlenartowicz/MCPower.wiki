@@ -43,7 +43,7 @@ model.set_effects("treatment=0.5, motivation=0.3")
 - **treatment=0.5** -- receiving the treatment increases satisfaction by 0.5 SD (medium-large effect)
 - **motivation=0.3** -- each 1 SD increase in motivation increases satisfaction by 0.3 SD
 
-For guidelines on choosing effect sizes, see [Effect Sizes](Effect-Sizes).
+For guidelines on choosing effect sizes, see [Effect Sizes](Concept-Effect-Sizes).
 
 ### Step 3: Set Variable Types
 
@@ -51,7 +51,7 @@ For guidelines on choosing effect sizes, see [Effect Sizes](Effect-Sizes).
 model.set_variable_type("treatment=binary")
 ```
 
-This tells MCPower that `treatment` is a 0/1 variable. For all available types, see [Variable Types](Variable-Types).
+This tells MCPower that `treatment` is a 0/1 variable. For all available types, see [Variable Types](Concept-Variable-Types).
 
 ### Step 4: Check Power
 
@@ -154,7 +154,7 @@ For custom group proportions:
 model.set_variable_type("condition=(factor,0.2,0.5,0.3)")  # 20%, 50%, 30%
 ```
 
-For pairwise comparisons between factor levels, see [ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests). For all variable types, see [Variable Types](Variable-Types).
+For pairwise comparisons between factor levels, see [ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc). For all variable types, see [Variable Types](Concept-Variable-Types).
 
 ---
 
@@ -189,7 +189,7 @@ treatment                                75           85           100
 | **Realistic** | Mild effect variations, small assumption violations | Recommended for most studies |
 | **Doomer** | Larger variations, stronger violations | Conservative planning |
 
-For details, see [Scenario Analysis](Scenario-Analysis).
+For details, see [Scenario Analysis](Concept-Scenario-Analysis).
 
 ---
 
@@ -208,7 +208,7 @@ model.set_effects("hp=0.5, wt=0.3, cyl[6]=0.2, cyl[8]=0.4")
 model.find_power(sample_size=100)
 ```
 
-MCPower auto-detects variable types based on unique values: 2 = binary, 3-6 = factor, 7+ = continuous. Override with `data_types` parameter. For details, see [Uploading Data](Uploading-Data).
+MCPower auto-detects variable types based on unique values: 2 = binary, 3-6 = factor, 7+ = continuous. Override with `data_types` parameter. For details, see [Uploading Data](Tutorial-Own-Data).
 
 ---
 
@@ -241,13 +241,13 @@ model.find_power(sample_size=100, target_test="treatment")
 ## Next Steps
 
 - **[Model Specification](Model-Specification)** -- Formula syntax, interactions
-- **[Effect Sizes](Effect-Sizes)** -- Choosing and interpreting effect sizes
-- **[Variable Types](Variable-Types)** -- All distribution types
-- **[Correlations](Correlations)** -- Setting predictor correlations
-- **[ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests)** -- Pairwise comparisons
-- **[Multiple Testing Corrections](Multiple-Testing-Corrections)** -- Bonferroni, FDR, Holm
-- **[Scenario Analysis](Scenario-Analysis)** -- Robustness testing
-- **[Mixed-Effects Models](Mixed-Effects-Models)** -- Random intercepts, slopes, nested effects
-- **[Uploading Data](Uploading-Data)** -- Using empirical data
-- **[Performance & Backends](Performance-and-Backends)** -- C++ backend, parallelization
+- **[Effect Sizes](Concept-Effect-Sizes)** -- Choosing and interpreting effect sizes
+- **[Variable Types](Concept-Variable-Types)** -- All distribution types
+- **[Correlations](Concept-Correlations)** -- Setting predictor correlations
+- **[ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc)** -- Pairwise comparisons
+- **[Multiple Testing Corrections](Tutorial-Multiple-Testing)** -- Bonferroni, FDR, Holm
+- **[Scenario Analysis](Concept-Scenario-Analysis)** -- Robustness testing
+- **[Mixed-Effects Models](Concept-Mixed-Effects)** -- Random intercepts, slopes, nested effects
+- **[Uploading Data](Tutorial-Own-Data)** -- Using empirical data
+- **[Performance & Backends](Concept-Performance)** -- C++ backend, parallelization
 - **[API Reference](API-Reference)** -- Full method documentation

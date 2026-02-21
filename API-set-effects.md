@@ -90,7 +90,7 @@ model.find_power(sample_size=100)
 
 ## See Also
 
-- [Effect Sizes](Effect-Sizes) -- Understanding and choosing effect sizes
+- [Effect Sizes](Concept-Effect-Sizes) -- Understanding and choosing effect sizes
 - [API: set_factor_levels()](API-set-factor-levels) -- Define named factor levels for bracket notation
 - [API: set_variable_type()](API-set-variable-type) -- Declare binary/factor variables before setting effects
 - [Tutorial: Your First Power Analysis](Tutorial-First-Analysis) -- Complete walkthrough including effect sizes

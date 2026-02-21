@@ -57,7 +57,7 @@ Interaction effects (e.g., `x1:x2`) are typically smaller than main effects. Val
 
 ### Factor Variables
 
-Each dummy variable gets its own beta relative to the reference level. If two non-reference levels have different betas (e.g., 0.30 and 0.70), the implicit contrast between them is the difference (0.40). This matters for [post-hoc comparisons](ANOVA-and-Post-Hoc-Tests).
+Each dummy variable gets its own beta relative to the reference level. If two non-reference levels have different betas (e.g., 0.30 and 0.70), the implicit contrast between them is the difference (0.40). This matters for [post-hoc comparisons](Tutorial-ANOVA-PostHoc).
 
 ---
 
@@ -88,5 +88,5 @@ Each dummy variable gets its own beta relative to the reference level. If two no
 ## Learn More
 
 - **[Tutorial: Your First Power Analysis](Tutorial-First-Analysis)** -- setting effects in a complete workflow
-- **[ANOVA & Post-Hoc Tests](ANOVA-and-Post-Hoc-Tests)** -- factor effects and pairwise comparisons
+- **[ANOVA & Post-Hoc Tests](Tutorial-ANOVA-PostHoc)** -- factor effects and pairwise comparisons
 - **[API Reference: set_effects](API-Reference#set_effects)** -- full parameter documentation

@@ -77,5 +77,5 @@ The standard error of a power estimate at 80% power is approximately `sqrt(0.8 *
 ## See Also
 
 - [API Reference](API-Reference) -- Full method listing
-- [Performance & Backends](Performance-and-Backends) -- Runtime considerations
+- [Performance & Backends](Concept-Performance) -- Runtime considerations
 - [API: set_alpha / set_power / set_seed](API-set-alpha-power-seed) -- Other simulation parameters

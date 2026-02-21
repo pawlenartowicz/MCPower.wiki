@@ -219,6 +219,23 @@ model.find_power(sample_size=300, target_test="condition[2]:experience, conditio
 
 When a factor is involved in an interaction, each dummy variable gets its own interaction term.
 
+### Factor-by-factor interaction
+
+```python
+model = MCPower("score = condition * group")
+model.set_variable_type("condition=(factor,3), group=binary")
+model.set_effects(
+    "condition[2]=0.40, condition[3]=0.60, group=0.30, "
+    "condition[2]:group=0.15, condition[3]:group=0.25"
+)
+model.find_power(
+    sample_size=300,
+    target_test="condition[2]:group, condition[3]:group",
+)
+```
+
+Each factor is expanded into dummies (reference level omitted), and the interaction produces the Cartesian product of the non-reference dummies. Here `condition` (3 levels) and `group` (binary) yield dummies `condition[2]`, `condition[3]`, and `group`, so the interaction terms are `condition[2]:group` and `condition[3]:group`. Use `target_test` with all interaction terms for a joint test.
+
 ### Test all effects together
 
 ```python
@@ -255,5 +272,5 @@ Use a wider search range than you would for main effects. Interaction tests comm
 - **[Tutorial: Finding the Right Sample Size](Tutorial-Sample-Size)** -- Systematic sample size search
 - **[Tutorial: Correlated Predictors](Tutorial-Correlations)** -- Correlations between predictors further affect interaction power
 - **[Model Specification](Model-Specification)** -- Full formula syntax reference, including `*` and `:` operators
-- **[Effect Sizes](Effect-Sizes)** -- Guidelines for choosing interaction effect sizes
+- **[Effect Sizes](Concept-Effect-Sizes)** -- Guidelines for choosing interaction effect sizes
 - **[API Reference](API-Reference)** -- Full parameter documentation for `find_power` and `find_sample_size`

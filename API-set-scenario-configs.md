@@ -124,6 +124,6 @@ model.find_power(sample_size=200, scenarios=True)
 
 ## See Also
 
-- [Scenario Analysis](Scenario-Analysis) -- Conceptual guide to scenario analysis
+- [Scenario Analysis](Concept-Scenario-Analysis) -- Conceptual guide to scenario analysis
 - [API: set_heterogeneity / set_heteroskedasticity](API-set-heterogeneity) -- Manual assumption violations (without scenarios)
 - [API Reference](API-Reference) -- Full method listing

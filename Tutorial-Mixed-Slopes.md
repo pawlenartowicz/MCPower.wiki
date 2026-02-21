@@ -328,6 +328,6 @@ model.find_power(sample_size=1500)
 
 - **[Tutorial: Random Intercepts](Tutorial-Mixed-Intercepts)** -- The simpler random-intercept-only model
 - **[Tutorial: Nested Random Effects](Tutorial-Mixed-Nested)** -- Students in classrooms in schools
-- **[Mixed-Effects Models](Mixed-Effects-Models)** -- Overview of all mixed-effects features
-- **[Effect Sizes](Effect-Sizes)** -- Guidelines for choosing standardized effect sizes
+- **[Mixed-Effects Models](Concept-Mixed-Effects)** -- Overview of all mixed-effects features
+- **[Effect Sizes](Concept-Effect-Sizes)** -- Guidelines for choosing standardized effect sizes
 - **[API Reference](API-Reference)** -- Full parameter documentation for `set_cluster()` and `set_max_failed_simulations()`

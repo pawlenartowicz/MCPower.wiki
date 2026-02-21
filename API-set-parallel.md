@@ -85,6 +85,6 @@ model = (
 
 ## See Also
 
-- [Performance & Backends](Performance-and-Backends) -- Backend details and benchmarks
+- [Performance & Backends](Concept-Performance) -- Backend details and benchmarks
 - [API Reference](API-Reference) -- Full method listing
 - [API: set_simulations](API-set-simulations) -- Controlling simulation counts

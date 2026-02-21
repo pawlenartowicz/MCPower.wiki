@@ -128,7 +128,7 @@ All `set_*` methods return `self` for method chaining. They can be called in any
 model.set_effects(effects: str) -> MCPower
 ```
 
-Set effect sizes (standardized regression coefficients). See [Effect Sizes](Effect-Sizes).
+Set effect sizes (standardized regression coefficients). See [Effect Sizes](Concept-Effect-Sizes).
 
 ```python
 model.set_effects("treatment=0.5, age=0.3, group[2]=0.4, group[3]=0.6")
@@ -141,7 +141,7 @@ model.set_effects("group=0.5")  # shorthand: same effect for all factor levels
 model.set_variable_type(types: str) -> MCPower
 ```
 
-Set variable types. See [Variable Types](Variable-Types).
+Set variable types. See [Variable Types](Concept-Variable-Types).
 
 ```python
 model.set_variable_type("treatment=binary, condition=(factor,3), income=right_skewed")
@@ -155,7 +155,7 @@ model.set_variable_type("group=(factor,0.2,0.5,0.3)")  # custom proportions
 model.set_correlations(corr) -> MCPower
 ```
 
-Set predictor correlations. Accepts string or numpy matrix. See [Correlations](Correlations).
+Set predictor correlations. Accepts string or numpy matrix. See [Correlations](Concept-Correlations).
 
 ```python
 model.set_correlations("corr(x1, x2)=0.3, corr(x1, x3)=-0.2")
@@ -178,7 +178,7 @@ model.set_cluster(
 ) -> MCPower
 ```
 
-Configure cluster structure for mixed-effects models. See [Mixed-Effects Models](Mixed-Effects-Models).
+Configure cluster structure for mixed-effects models. See [Mixed-Effects Models](Concept-Mixed-Effects).
 
 | Parameter | Description | Valid Range |
 |---|---|---|
@@ -219,7 +219,7 @@ Set the number of Monte Carlo simulations. Default: 1,600 for OLS, 800 for mixed
 | `n_simulations` | required | Number of simulations (positive integer) |
 | `model_type` | `None` | Which count to set: `None` (both), `"linear"` (OLS only), `"mixed"` (mixed models only) |
 
-See [Performance & Backends](Performance-and-Backends). **Detailed:** [API: set_simulations](API-set-simulations).
+See [Performance & Backends](Concept-Performance). **Detailed:** [API: set_simulations](API-set-simulations).
 
 ### set_alpha
 
@@ -304,7 +304,7 @@ model.set_factor_levels("group=control,drug_a; dose=low,medium,high")  # multipl
 model.set_scenario_configs(configs: dict) -> MCPower
 ```
 
-Customize scenario analysis parameters. Provided configs are merged with defaults: existing scenario keys are updated, new keys are added. See [Scenario Analysis](Scenario-Analysis). **Detailed:** [API: set_scenario_configs](API-set-scenario-configs).
+Customize scenario analysis parameters. Provided configs are merged with defaults: existing scenario keys are updated, new keys are added. See [Scenario Analysis](Concept-Scenario-Analysis). **Detailed:** [API: set_scenario_configs](API-set-scenario-configs).
 
 ```python
 model.set_scenario_configs({
@@ -325,7 +325,7 @@ model.upload_data(
 )
 ```
 
-Upload empirical data. **Does not return `self`** -- cannot be chained. See [Uploading Data](Uploading-Data).
+Upload empirical data. **Does not return `self`** -- cannot be chained. See [Uploading Data](Tutorial-Own-Data).
 
 | Parameter | Default | Description |
 |---|---|---|

@@ -168,5 +168,5 @@ print(f"Simulations: {result['model']['n_simulations']}")
 
 - [API Reference](API-Reference) -- Full method listing
 - [API: Progress Reporting](API-Progress) -- Monitoring long-running analyses
-- [Multiple Testing Corrections](Multiple-Testing-Corrections) -- Corrected power output
+- [Multiple Testing Corrections](Tutorial-Multiple-Testing) -- Corrected power output
 - [Quick Start](Quick-Start) -- Programmatic access example
