@@ -25,6 +25,7 @@
 - [Correlations](Concept-Correlations)
 - [Scenario Analysis](Concept-Scenario-Analysis)
 - [Mixed-Effects Models](Concept-Mixed-Effects)
+- [LME Validation](Concept-LME-Validation)
 - [Performance](Concept-Performance)
 
 **Reference**
