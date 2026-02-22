@@ -6,7 +6,56 @@
 
 ## Goal
 
-You want to prepare your data file for upload into MCPower so that auto-detection works correctly and no errors occur.
+You have data in Excel, Google Sheets, SPSS, or another tool, and you want to export it as a CSV file that MCPower can read without errors.
+
+This page covers:
+1. How to **export a CSV** from common tools
+2. What **format rules** your CSV must follow
+3. How MCPower **auto-detects** variable types from your data
+
+---
+
+## Creating Your CSV File
+
+### From Excel
+
+1. Open your spreadsheet in Excel
+2. Make sure your data starts in row 1 with column headers (no blank rows above)
+3. Remove any merged cells, formulas, or special formatting
+4. Go to **File > Save As**
+5. Choose **CSV UTF-8 (Comma delimited) (*.csv)** as the file type
+6. Click **Save**
+
+> **Tip:** If you only see "CSV (Comma delimited)" without "UTF-8", that older format usually works too, but UTF-8 is safer for special characters (accents, non-English text).
+
+### From Google Sheets
+
+1. Open your spreadsheet in Google Sheets
+2. Make sure your data starts in row 1 with column headers
+3. Go to **File > Download > Comma Separated Values (.csv)**
+4. The file is saved to your Downloads folder
+
+Google Sheets exports as UTF-8 with comma separators by default — no extra settings needed.
+
+### From SPSS
+
+1. Open your dataset in SPSS
+2. Go to **File > Save As**
+3. Set the file type to **Comma Separated Values (*.csv)**
+4. Check **"Write variable names to spreadsheet"** so the header row is included
+5. Click **Save**
+
+Alternatively, use SPSS syntax:
+```
+SAVE TRANSLATE
+  /OUTFILE="pilot_data.csv"
+  /TYPE=CSV
+  /ENCODING="UTF8"
+  /FIELDNAMES
+  /REPLACE.
+```
+
+> **Note:** SPSS may encode missing values as `.` (dot). MCPower does not accept missing values — remove or impute them before exporting (see [Step 4](#4-no-missing-values-or-empty-cells) below).
 
 ---
 
@@ -199,10 +248,10 @@ MCPower classifies each column based on the count of unique values:
 |---|---|---|
 | 1 | Dropped with warning | A column that is all `1` |
 | 2 | Binary | `treatment` with values `0, 1` |
-| 3--6 | Factor | `education` with values `"high_school", "college", "graduate"` |
+| 3–6 | Factor | `education` with values `"high_school", "college", "graduate"` |
 | 7+ | Continuous | `age` with values `24, 26, 29, 31, 34, 38, 41, 45` |
 
-**String columns** with 2--20 unique values are auto-detected as factors. String columns with more than 20 unique values raise an error.
+**String columns** with 2–20 unique values are auto-detected as factors. String columns with more than 20 unique values raise an error.
 
 If auto-detection gets it wrong, override with `data_types`:
 
@@ -244,6 +293,5 @@ Before uploading your CSV, verify:
 
 ## Next Steps
 
-- **[Tutorial: Power Analysis with Your Own Data](Tutorial-Own-Data)** -- using your uploaded data in a full analysis
-- **[Uploading Data](Tutorial-Own-Data)** -- full concept reference for `upload_data()`
-- **[API Reference](API-Reference)** -- complete `upload_data()` parameter documentation
+- **[Tutorial: Power Analysis with Your Own Data](Tutorial-Own-Data)** — using your uploaded data in a full analysis
+- **[`upload_data()` API Reference](API-upload-data)** — complete parameter documentation
