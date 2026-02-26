@@ -18,6 +18,8 @@
 - [Mixed: Random Intercepts](Tutorial-Mixed-Intercepts)
 - [Mixed: Random Slopes](Tutorial-Mixed-Slopes)
 - [Mixed: Nested Effects](Tutorial-Mixed-Nested)
+- [Test Formula](Tutorial-Test-Formula)
+- [Custom Scenarios](Tutorial-Custom-Scenarios)
 
 **Concepts**
 - [Effect Sizes](Concept-Effect-Sizes)
@@ -26,7 +28,9 @@
 - [Scenario Analysis](Concept-Scenario-Analysis)
 - [Mixed-Effects Models](Concept-Mixed-Effects)
 - [LME Validation](Concept-LME-Validation)
+- [How It Is Validated](How-It-Is-Validated)
 - [Performance](Concept-Performance)
+- [Limitations](Limitations)
 
 **Reference**
 - [Model Specification](Model-Specification)
@@ -42,13 +46,9 @@
 - [set_correlations()](API-set-correlations)
 - [set_cluster()](API-set-cluster)
 - [upload_data()](API-upload-data)
-- [set_simulations()](API-set-simulations)
+- [set_simulations / set_parallel / set_max_failed](API-set-simulations)
 - [set_alpha / set_power / set_seed](API-set-alpha-power-seed)
-- [set_parallel()](API-set-parallel)
 - [Correction Methods](API-set-correction)
 - [set_scenario_configs()](API-set-scenario-configs)
-- [set_heterogeneity()](API-set-heterogeneity)
-- [set_max_failed_simulations()](API-set-max-failed)
-- [apply()](API-apply)
 - [Progress Reporting](API-Progress)
 - [Return Values](API-Return-Values)
